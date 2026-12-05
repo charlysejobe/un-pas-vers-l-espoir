@@ -684,26 +684,91 @@
   /* ===========================
      BANNIÈRE REMERCIEMENTS
      =========================== */
-  #thanks-banner .problem-label {
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    color: #FDE68A;
-    margin-bottom: 0.6rem;
+  .thanks-banner {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 5rem 2rem 4rem;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(180deg, #FFF6D8 0%, var(--warm-white) 70%);
+    border: 1px solid rgba(212,164,23,0.3);
+    box-shadow: var(--shadow-md);
   }
-  
-  #thanks-banner .problem-text p {
-    color: #FFFFFF;
-    font-size: 0.96rem;
-    line-height: 1.75;
+
+  /* Soleil : halo + rayons très discrets qui s'estompent */
+  .thanks-banner::before {
+    content: '';
+    position: absolute;
+    top: -340px; left: 50%;
+    width: 760px; height: 760px;
+    margin-left: -380px;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle, rgba(245,194,39,0.5) 0%, rgba(245,194,39,0.16) 38%, transparent 64%),
+      repeating-conic-gradient(from 0deg, rgba(245,194,39,0.08) 0 2deg, transparent 2deg 10deg);
+    -webkit-mask-image: radial-gradient(circle, #000 18%, transparent 68%);
+            mask-image: radial-gradient(circle, #000 18%, transparent 68%);
+    pointer-events: none;
   }
-  
-  #thanks-banner .solution-text strong {
-    color: #FFFFFF;
-    font-size: 1.12rem;
+
+  .thanks-banner > * { position: relative; }
+
+  .thanks-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--brown);
+  }
+
+  .thanks-eyebrow::before,
+  .thanks-eyebrow::after {
+    content: '';
+    width: 38px; height: 1px;
+    background: var(--yellow-dark);
+  }
+
+  .thanks-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.9rem, 4vw, 2.9rem);
+    font-weight: 700;
+    line-height: 1.18;
     letter-spacing: -0.01em;
+    color: var(--brown-dark);
+    max-width: 720px;
+    margin: 1.25rem auto 1.4rem;
   }
-  
+
+  .thanks-title em { font-style: italic; color: #C88A1E; }
+
+  .thanks-text {
+    max-width: 600px;
+    margin: 0 auto 2.25rem;
+    color: var(--text-light);
+    font-size: 1.02rem;
+    line-height: 1.8;
+  }
+
+  .thanks-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .thanks-note {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(123,79,46,0.14);
+    font-size: 0.88rem;
+    color: var(--text-light);
+  }
+
+  .thanks-note strong { color: var(--brown-dark); }
+
   /* ===========================
      ACTIONS
      =========================== */
@@ -1768,6 +1833,8 @@
       gap: 1.25rem;
     }
   
+    .thanks-banner { padding: 3.75rem 1.5rem 3rem; }
+    .thanks-banner::before { top: -380px; }
     .impact-cards { grid-template-columns: 1fr; }
     .impact-card.featured { transform: none; }
     .impact-card.featured:hover { transform: translateY(-6px); }
@@ -1792,9 +1859,23 @@
     .don-btn { padding: 0.6rem 1rem; }
     .don-box { padding: 2rem 1.25rem; }
     .problem-banner { border-radius: var(--radius-lg); }
+    .thanks-banner { border-radius: var(--radius-lg); }
+    .thanks-eyebrow { letter-spacing: 0.14em; font-size: 0.72rem; }
+    .thanks-eyebrow::before, .thanks-eyebrow::after { display: none; }
     .hero-visual { height: 380px; max-width: 320px; }
     .hero-logo-wrap { width: 230px; height: 230px; margin: -115px 0 0 -115px; }
     .hero-logo-img { width: 210px; }
     .hero-photo { width: 150px; height: 180px; border-width: 4px; }
     .hero-badge { font-size: 0.75rem; padding: 0.55rem 1rem; bottom: 12px; }
   }
+/* ===== RETOUR DON ===== */
+.don-feedback {
+  margin: 1rem auto 0;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md, 12px);
+  font-size: 0.92rem;
+  font-weight: 600;
+  max-width: 420px;
+}
+.don-feedback-error { background: #FDECEA; color: #9B2C1F; }
+.don-feedback-ok { background: #E8F5E9; color: #256029; }
