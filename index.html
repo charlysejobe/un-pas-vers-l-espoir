@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -13,6 +12,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
   <!-- NAV -->
   <nav id="navbar" class="navbar">
     <div class="nav-container">
@@ -27,8 +27,10 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#mission" class="nav-link">Notre Mission</a></li>
         <li><a href="#actions" class="nav-link">Nos Actions</a></li>
+        <li><a href="#galerie" class="nav-link">Galerie</a></li>
         <li><a href="#impact" class="nav-link">Impact</a></li>
         <li><a href="#benevole" class="nav-link">Bénévolat</a></li>
+        <li><a href="#remerciements" class="nav-link">Remerciements</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
         <li><a href="#don" class="nav-cta" id="don-nav-btn">Faire un Don</a></li>
       </ul>
@@ -37,14 +39,670 @@
       </button>
     </div>
   </nav>
+
   <!-- HERO -->
   <section id="hero" class="hero">
-    <div class="hero-bg">
-      <div class="hero-particles" id="hero-particles"></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Association Solidaire · Sénégal
+    <div class="hero-bg-shape shape-1"></div>
+    <div class="hero-bg-shape shape-2"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">Association solidaire · Sénégal</div>
+        <h1 class="hero-title">Un petit geste peut <span>changer une vie</span></h1>
+        <p class="hero-subtitle">
+          Aider les femmes et les enfants<br/>
+          <strong>en milieu rural au Sénégal</strong>
+        </p>
+        <p class="hero-text">
+          La terre nourrit, la lumière fait grandir.<br/>
+          Ensemble, elles symbolisent l'espoir.
+        </p>
+        <div class="hero-actions">
+          <a href="#don" class="btn btn-primary" id="hero-don-btn">Faire un Don</a>
+          <a href="#mission" class="btn btn-secondary" id="hero-mission-btn">Découvrir notre mission</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-target="50">0</span>
+            <span class="stat-label">Femmes aidées</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="2">0</span>
+            <span class="stat-label">Villages touchés</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="10">0</span>
+            <span class="stat-label">Bénévoles engagés</span>
+          </div>
+        </div>
       </div>
-      <h1 class="hero-title">
+
+      <div class="hero-visual">
+        <div class="hero-photo hero-photo-1">
+          <img src="images/fabrication.jpeg" alt="Fabrication des protections hygiéniques" loading="eager"
+               onerror="this.parentElement.classList.add('no-photo')" />
+        </div>
+        <div class="hero-logo-wrap">
+          <img src="logo.png" alt="Un Pas Vers l'Espoir" class="hero-logo-img" />
+        </div>
+        <div class="hero-photo hero-photo-2">
+          <img src="images/kits.jpeg" alt="Kits d'hygiène de l'association" loading="eager"
+               onerror="this.parentElement.classList.add('no-photo')" />
+        </div>
+        <div class="hero-badge">En partenariat avec <strong>Kitambaa</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section id="mission" class="section mission-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Notre Mission</div>
+        <h2 class="section-title">Pourquoi nous existons</h2>
+        <p class="section-subtitle">
+          Dans les zones rurales du Sénégal, des milliers de femmes et d'enfants 
+          font face à des difficultés d'accès aux besoins essentiels.
+        </p>
+      </div>
+      <div class="mission-grid">
+        <div class="mission-card reveal" id="mission-card-1">
+          <div class="mission-icon-bar"></div>
+          <h3>Précarité Menstruelle</h3>
+          <p>
+            Dans certaines zones rurales, les femmes n'ont pas accès aux protections 
+            hygiéniques. Cela entraîne des absences scolaires pour les jeunes filles 
+            et un manque de dignité.
+          </p>
+        </div>
+        <div class="mission-card reveal" id="mission-card-2">
+          <div class="mission-icon-bar"></div>
+          <h3>Accès à l'Éducation</h3>
+          <p>
+            L'éducation est le moteur du changement. Nous soutenons les enfants 
+            et les jeunes filles pour qu'elles puissent rester à l'école 
+            et construire leur avenir.
+          </p>
+        </div>
+        <div class="mission-card reveal" id="mission-card-3">
+          <div class="mission-icon-bar"></div>
+          <h3>Solidarité Active</h3>
+          <p>
+            Nous croyons qu'un petit geste peut changer une vie. Chaque don, 
+            chaque partage, chaque engagement contribue à transformer 
+            des réalités difficiles.
+          </p>
+        </div>
+      </div>
+
+      <div class="problem-banner reveal" id="problem-banner">
+        <div class="problem-text">
+          <div class="problem-label">Le problème</div>
+          <h3>La réalité dans les zones rurales</h3>
+          <ul class="problem-list">
+            <li>Des absences à l'école pour les jeunes filles chaque mois</li>
+            <li>Des problèmes d'hygiène récurrents faute de ressources</li>
+            <li>Un manque de dignité et de confort au quotidien</li>
+            <li>Un isolement renforcé par la précarité économique</li>
+          </ul>
+        </div>
+        <div class="problem-action">
+          <div class="solution-box">
+            <div class="solution-text">
+              <strong>Notre réponse</strong>
+              <p>Distributions, sensibilisation, et accompagnement solidaire pour des femmes et enfants dignes.</p>
+            </div>
+          </div>
+          <a href="#actions" class="btn btn-primary" id="see-actions-btn">Voir nos actions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIONS -->
+  <section id="actions" class="section actions-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Nos Actions</div>
+        <h2 class="section-title">Ce que nous faisons concrètement</h2>
+        <p class="section-subtitle">
+          Des actions de terrain, pensées pour répondre aux besoins réels 
+          des communautés rurales au Sénégal.
+        </p>
+      </div>
+      <div class="actions-timeline">
+
+        <!-- ACTION 1 : Distributions -->
+        <div class="action-item reveal" id="action-1">
+          <div class="action-number">01</div>
+          <div class="action-content">
+            <figure class="action-photo">
+              <img src="images/filles.jpeg"
+                   alt="Distribution de protections hygiéniques dans un village du Sénégal"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('no-photo')" />
+              <figcaption>Distribution dans un village</figcaption>
+            </figure>
+            <div class="action-body">
+              <h3>Distributions de Protections Hygiéniques</h3>
+              <p>
+                Nous organisons des distributions directes dans les villages pour 
+                fournir des protections hygiéniques aux femmes et aux jeunes filles. 
+                Avec seulement 5 euros, vous pouvez aider une femme à vivre dignement.
+              </p>
+              <div class="action-tag">Impact direct</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTION 2 : Sensibilisation -->
+        <div class="action-item reveal" id="action-2">
+          <div class="action-number">02</div>
+          <div class="action-content">
+            <figure class="action-photo">
+              <img src="images/sensibilisation.jpeg"
+                   alt="Action de sensibilisation à la santé menstruelle auprès des communautés"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('no-photo')" />
+              <figcaption>Séance de sensibilisation</figcaption>
+            </figure>
+            <div class="action-body">
+              <h3>Actions de Sensibilisation</h3>
+              <p>
+                Nous menons des campagnes de sensibilisation dans les communautés 
+                pour briser les tabous autour de la santé menstruelle et 
+                promouvoir l'hygiène et l'éducation.
+              </p>
+              <div class="action-tag">Éducation &amp; Santé</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTION 3 : Aides solidaires -->
+        <div class="action-item reveal" id="action-3">
+          <div class="action-number">03</div>
+          <div class="action-content">
+            <figure class="action-photo">
+              <img src="images/kits.jpeg"
+                   alt="Aides solidaires apportées aux enfants et aux familles"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('no-photo')" />
+              <figcaption>Aides solidaires</figcaption>
+            </figure>
+            <div class="action-body">
+              <h3>Aides Solidaires</h3>
+              <p>
+                Au-delà des protections hygiéniques, nous apportons des aides 
+                solidaires variées : soutien scolaire, matériel de première 
+                nécessité, et accompagnement social.
+              </p>
+              <div class="action-tag">Solidarité globale</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACTION 4 : Braderie / collecte de fonds -->
+        <div class="action-item reveal" id="action-4">
+          <div class="action-number">04</div>
+          <div class="action-content">
+            <figure class="action-photo">
+              <img src="images/braderie.jpeg"
+                   alt="Braderie solidaire organisée pour collecter des fonds"
+                   loading="lazy"
+                   onerror="this.parentElement.classList.add('no-photo')" />
+              <figcaption>Notre braderie solidaire</figcaption>
+            </figure>
+            <div class="action-body">
+              <h3>Braderie &amp; Collectes de Fonds</h3>
+              <p>
+                Pour financer nos actions sur le terrain, nous organisons des 
+                événements de collecte de fonds, comme notre braderie solidaire. 
+                Chaque vente, chaque visite et chaque partage nous permettent 
+                de continuer à agir.
+              </p>
+              <div class="action-tag">Collecte de fonds</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section id="galerie" class="section galerie-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Galerie</div>
+        <h2 class="section-title">Nos actions en images</h2>
+        <p class="section-subtitle">
+          De la fabrication des protections à leur distribution dans les villages :
+          découvrez le travail des femmes et des bénévoles qui font vivre l'association.
+        </p>
+      </div>
+
+      <div class="galerie-filters reveal" id="galerie-filters">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="fabrication">Fabrication</button>
+        <button class="filter-btn" data-filter="kits">Les kits</button>
+        <button class="filter-btn" data-filter="distribution">Bénéficiaires</button>
+        <button class="filter-btn" data-filter="braderie">Braderie</button>
+      </div>
+
+      <div class="galerie-grid" id="galerie-grid">
+        <!-- Pour ajouter une photo : copiez un bloc <figure>, changez le fichier, la légende
+             et data-category (fabrication, kits, distribution, braderie) -->
+
+        <figure class="galerie-item" data-category="fabrication">
+          <img src="images/fabrication.jpeg" alt="Des femmes fabriquent des protections hygiéniques" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Fabrication des protections</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="kits">
+          <img src="images/kit.jpeg" alt="Un kit d'hygiène" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Un kit d'hygiène</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="kits">
+          <img src="images/kits.jpeg" alt="Kits d'hygiène prêts à être distribués" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Nos kits d'hygiène</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="distribution">
+          <img src="images/filles.jpeg" alt="Des jeunes filles bénéficiaires des kits" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Jeunes filles bénéficiaires</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="braderie">
+          <img src="images/kit_vente.jpeg" alt="Vente de kits" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Vente des kits</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="braderie">
+          <img src="images/braderie.jpeg" alt="Braderie solidaire" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Braderie solidaire</figcaption>
+        </figure>
+
+        <figure class="galerie-item" data-category="fabrication">
+          <img src="images/kitambaa_equipe.jpeg" alt="Les partenaires de Kitambaa, qui fabriquent les protections hygiéniques" loading="lazy"
+               onerror="this.parentElement.classList.add('no-photo')" />
+          <figcaption>Nos partenaires Kitambaa, qui fabriquent les protections</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Agrandissement des photos -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fermer">&times;</button>
+    <img src="" alt="" id="lightbox-img" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- IMPACT / DON -->
+  <section id="impact" class="section impact-section">
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag light">Votre Impact</div>
+        <h2 class="section-title light">Chaque euro compte</h2>
+        <p class="section-subtitle light">
+          Avec un petit geste, vous pouvez changer une vie.
+        </p>
+      </div>
+      <div class="impact-cards">
+        <div class="impact-card reveal" id="impact-card-1">
+          <div class="impact-amount">5 €</div>
+          <div class="impact-desc">permettent d'aider<br/><strong>une femme</strong> pendant un mois</div>
+        </div>
+        <div class="impact-card featured reveal" id="impact-card-2">
+          <div class="impact-badge">Le plus populaire</div>
+          <div class="impact-amount">20 €</div>
+          <div class="impact-desc">soutiennent<br/><strong>4 femmes</strong> pendant un mois</div>
+        </div>
+        <div class="impact-card reveal" id="impact-card-3">
+          <div class="impact-amount">50 €</div>
+          <div class="impact-desc">financent une<br/><strong>distribution complète</strong></div>
+        </div>
+      </div>
+      <div id="don" class="don-section reveal">
+        <div class="don-box">
+          <h3>Faites un don aujourd'hui</h3>
+          <p>Votre soutien, aussi petit soit-il, permet de continuer nos actions sur le terrain.</p>
+          <div class="don-amounts">
+            <button class="don-btn" id="don-5" onclick="selectAmount(this, 5)">5 €</button>
+            <button class="don-btn active" id="don-20" onclick="selectAmount(this, 20)">20 €</button>
+            <button class="don-btn" id="don-50" onclick="selectAmount(this, 50)">50 €</button>
+            <button class="don-btn" id="don-100" onclick="selectAmount(this, 100)">100 €</button>
+          </div>
+          <div class="don-custom">
+            <input type="number" id="don-input" placeholder="Montant personnalisé (€)" min="1" />
+          </div>
+          <button class="btn btn-primary btn-large" id="donate-btn" onclick="donate()">
+            Je fais un don
+          </button>
+          <p class="don-feedback don-feedback-error" id="don-error" role="alert" style="display:none"></p>
+          <p class="don-feedback don-feedback-ok" id="don-thanks" style="display:none">💛 Merci infiniment pour votre don ! Votre générosité va directement soutenir nos actions.</p>
+          <p class="don-note">Paiement sécurisé par HelloAsso · Carte bancaire</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉSEAUX SOCIAUX -->
+  <section id="posts" class="section posts-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Réseaux Sociaux</div>
+        <h2 class="section-title">Rejoignez notre communauté</h2>
+        <p class="section-subtitle">
+          Suivez-nous sur les réseaux sociaux pour rester informé de nos actions 
+          et participer à notre mouvement solidaire.
+        </p>
+      </div>
+
+      <div class="social-grid">
+
+        <!-- FACEBOOK -->
+        <div class="social-post reveal" id="social-post-facebook">
+          <div class="post-header">
+            <div class="post-platform-logo">
+              <svg class="platform-svg facebook-svg" viewBox="0 0 24 24" fill="currentColor" aria-label="Facebook">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </div>
+            <span class="post-network-name">Facebook</span>
+          </div>
+          <div class="post-visual launch-post">
+            <div class="post-visual-text">
+              <div class="pv-title">Un Pas Vers l'Espoir</div>
+              <div class="pv-sub">Soutenir les femmes et les enfants dans les milieux ruraux au Sénégal</div>
+            </div>
+          </div>
+          <div class="post-caption">
+            Bienvenue sur la page officielle de Un Pas Vers l'Espoir. Notre association agit pour soutenir les femmes et les enfants vivant dans les zones rurales au Sénégal.
+          </div>
+          <div class="post-tags">#UnPasVersLEspoir #Sénégal #Solidarité</div>
+        </div>
+
+        <!-- INSTAGRAM -->
+        <div class="social-post reveal" id="social-post-instagram">
+          <div class="post-header">
+            <div class="post-platform-logo">
+              <svg class="platform-svg instagram-svg" viewBox="0 0 24 24" fill="currentColor" aria-label="Instagram">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </div>
+            <span class="post-network-name">Instagram</span>
+          </div>
+          <div class="post-visual problem-post">
+            <div class="post-visual-text dark">
+              <div class="pv-title dark">Dans certaines zones rurales,</div>
+              <div class="pv-sub dark">les femmes n'ont pas accès aux protections hygiéniques.</div>
+            </div>
+          </div>
+          <div class="post-caption">
+            La précarité menstruelle touche de nombreuses femmes dans le monde. Nous agissons pour changer cette réalité. Ensemble, nous pouvons faire la différence.
+          </div>
+          <div class="post-tags">#PrécaritéMenstruelle #Droits #Femmes</div>
+        </div>
+
+      </div>
+
+      <div class="social-links reveal" id="social-links">
+        <h3>Suivez-nous</h3>
+        <div class="social-buttons">
+          <a href="#" class="social-btn facebook icon-only" id="facebook-link" aria-label="Notre page Facebook">
+            <svg class="social-logo-svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/unpas_vers_lespoir" target="_blank" rel="noopener" class="social-btn instagram icon-only" id="instagram-link" aria-label="Notre page Instagram">
+            <svg class="social-logo-svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÉNÉVOLES -->
+  <section id="benevole" class="section benevole-section">
+    <div class="container">
+      <div class="benevole-grid">
+        <div class="benevole-text reveal" id="benevole-text">
+          <div class="section-tag">Bénévolat</div>
+          <h2>Devenez bénévole</h2>
+          <p>
+            Vous souhaitez vous engager pour une cause solidaire ? 
+            Rejoignez Un Pas Vers l'Espoir et participez à nos actions 
+            pour aider les femmes et les enfants dans les zones rurales du Sénégal.
+          </p>
+          <p>
+            <strong>Ensemble, nous pouvons faire beaucoup.</strong>
+          </p>
+          <ul class="benevole-list">
+            <li>Participer aux distributions de terrain</li>
+            <li>Aider à la communication et aux réseaux sociaux</li>
+            <li>Contribuer à l'organisation d'événements et de braderies</li>
+            <li>Sensibiliser votre entourage</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" id="benevole-cta-btn">
+            Je veux aider
+          </a>
+        </div>
+        <div class="benevole-visual reveal" id="benevole-visual">
+          <div class="benevole-card-stack">
+            <div class="bcard bcard-1">
+              <div class="bcard-text">
+                <strong>Impact Réel</strong>
+                <span>Vos actions changent des vies</span>
+              </div>
+            </div>
+            <div class="bcard bcard-2">
+              <div class="bcard-text">
+                <strong>Communauté</strong>
+                <span>Rejoignez 10 bénévoles engagés</span>
+              </div>
+            </div>
+            <div class="bcard bcard-3">
+              <div class="bcard-text">
+                <strong>Croissance</strong>
+                <span>Développez vos compétences</span>
+              </div>
+            </div>
+          </div>
+          <div class="benevole-quote">
+            « Un petit geste peut changer une vie »
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REMERCIEMENTS -->
+  <section id="remerciements" class="section mission-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Remerciements</div>
+        <h2 class="section-title">Merci à toutes les personnes engagées à nos côtés</h2>
+        <p class="section-subtitle">
+          Grâce à votre soutien, nous pouvons continuer à aider les femmes et les enfants 
+          dans les zones rurales du Sénégal. Chaque partage, chaque don et chaque soutien compte.
+        </p>
+      </div>
+      <div class="mission-grid">
+        <div class="mission-card reveal" id="thanks-card-1">
+          <div class="mission-icon-bar"></div>
+          <h3>Nos Bénévoles Engagés</h3>
+          <p>
+            Un immense merci aux 10 bénévoles mobilisés sur le terrain et à distance. 
+            Votre temps, votre énergie et votre solidarité rendent chacune de nos actions possible.
+          </p>
+        </div>
+        <div class="mission-card reveal" id="thanks-card-2">
+          <div class="mission-icon-bar"></div>
+          <h3>Nos Donateurs &amp; Soutiens</h3>
+          <p>
+            Merci à toutes celles et ceux qui contribuent par leurs dons, leurs achats 
+            lors de nos braderies solidaires et leurs partages sur les réseaux sociaux.
+          </p>
+        </div>
+        <div class="mission-card reveal" id="thanks-card-3">
+          <div class="mission-icon-bar"></div>
+          <h3>Nos Partenaires &amp; Artisanes</h3>
+          <p>
+            Merci à <strong>Kitambaa</strong> et aux femmes qui confectionnent les protections 
+            hygiéniques avec soin, ainsi qu'aux acteurs locaux qui facilitent nos distributions.
+          </p>
+        </div>
+      </div>
+
+      <div class="thanks-banner reveal" id="thanks-banner">
+        <div class="thanks-eyebrow">La lumière fait grandir</div>
+        <h3 class="thanks-title">Ensemble, faisons <em>un pas vers l'espoir</em></h3>
+        <p class="thanks-text">
+          Que vous soyez déjà engagé à nos côtés ou que vous découvriez notre association
+          aujourd'hui, votre solidarité transforme concrètement le quotidien de femmes
+          et de jeunes filles.
+        </p>
+        <div class="thanks-actions">
+          <a href="#posts" class="btn btn-primary" id="share-actions-btn">Partager nos actions</a>
+          <a href="#don" class="btn btn-secondary" id="thanks-don-btn">Faire un don</a>
+        </div>
+        <p class="thanks-note"><strong>Merci pour votre solidarité.</strong> Continuez à faire rayonner notre mission en partageant nos actions autour de vous.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Contact</div>
+        <h2 class="section-title">Contactez-nous</h2>
+        <p class="section-subtitle">
+          Que vous souhaitiez faire un don, devenir bénévole ou simplement 
+          en savoir plus, nous sommes là pour vous.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrap reveal" id="contact-form-wrap">
+          <form class="contact-form" id="contact-form" onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom *</label>
+                <input type="text" id="nom" name="nom" required placeholder="Votre nom" />
+              </div>
+              <div class="form-group">
+                <label for="prenom">Prénom *</label>
+                <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="votre.email@gmail.com" />
+            </div>
+            <div class="form-group">
+              <label for="sujet">Je souhaite...</label>
+              <select id="sujet" name="sujet">
+                <option value="">Choisissez un sujet</option>
+                <option value="don">Faire un don</option>
+                <option value="benevole">Devenir bénévole</option>
+                <option value="partenariat">Proposer un partenariat</option>
+                <option value="presse">Contact presse</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required rows="5" placeholder="Votre message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+              Envoyer le message
+            </button>
+            <div id="form-success" class="form-success" style="display:none;">
+              Merci ! Votre message a bien été envoyé. Nous vous répondrons très rapidement.
+            </div>
+            <div id="form-error" class="form-error" style="display:none;">
+              Oups, le message n'a pas pu être envoyé. Merci de réessayer dans quelques instants.
+            </div>
+          </form>
+        </div>
+        <div class="contact-info reveal" id="contact-info">
+          <div class="info-card">
+            <div class="info-text">
+              <strong>Réseaux sociaux</strong>
+              <span>
+                <a href="#" id="contact-facebook">Facebook</a> &amp;
+                <a href="https://www.instagram.com/unpas_vers_lespoir" target="_blank" rel="noopener" id="contact-instagram">Instagram</a>
+              </span>
+            </div>
+          </div>
+          <div class="values-box">
+            <h4>Nos valeurs</h4>
+            <div class="values-list">
+              <span class="value-tag">Solidarité</span>
+              <span class="value-tag">Espoir</span>
+              <span class="value-tag">Engagement</span>
+              <span class="value-tag">Humanité</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="logo.png" alt="Un Pas Vers l'Espoir" class="footer-logo-img" />
+        <div>
+          <div class="footer-logo-name">Un Pas Vers l'Espoir</div>
+          <div class="footer-logo-tagline">Aider les femmes et les enfants en milieux ruraux au Sénégal</div>
+        </div>
+      </div>
+      <div class="footer-bio">
+        <p>Association solidaire</p>
+        <p>Aide aux femmes et enfants au Sénégal</p>
+        <p>Lutte contre la précarité menstruelle</p>
+        <p>Un Pas Vers l'Espoir</p>
+      </div>
+      <div class="footer-links">
+        <a href="#mission" class="footer-link">Notre Mission</a>
+        <a href="#actions" class="footer-link">Nos Actions</a>
+        <a href="#don" class="footer-link">Faire un Don</a>
+        <a href="#benevole" class="footer-link">Bénévolat</a>
+        <a href="#remerciements" class="footer-link">Remerciements</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="footer-social-btn" id="footer-facebook" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/unpas_vers_lespoir" target="_blank" rel="noopener" class="footer-social-btn" id="footer-instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Un Pas Vers l'Espoir · Tous droits réservés · Association Loi 1901</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
